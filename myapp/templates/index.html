@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <!-- start navigation -->
+    <div class="navigaton">
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'contact' %}">Contact us</a>
+     </div>
+    <h1>This is my homepage</h1>
+    <img src="{% static 'images/gari1.jpeg' %}" alt="">
+    <img src="{% static 'images/gari2.jpeg' %}" alt="">
+</body>
+</html>
